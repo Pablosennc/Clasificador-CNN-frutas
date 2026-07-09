@@ -1,0 +1,382 @@
+[
+    {
+        "label": "pyautogui",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pyautogui",
+        "description": "pyautogui",
+        "detail": "pyautogui",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "pyautogui",
+        "description": "pyautogui",
+        "isExtraImport": true,
+        "detail": "pyautogui",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "pyautogui",
+        "description": "pyautogui",
+        "isExtraImport": true,
+        "detail": "pyautogui",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "pyautogui",
+        "description": "pyautogui",
+        "isExtraImport": true,
+        "detail": "pyautogui",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "keyboard",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "keyboard",
+        "description": "keyboard",
+        "detail": "keyboard",
+        "documentation": {}
+    },
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "win32api,",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "win32api.",
+        "description": "win32api.",
+        "detail": "win32api.",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "cv2",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "cv2",
+        "description": "cv2",
+        "detail": "cv2",
+        "documentation": {}
+    },
+    {
+        "label": "tensorflow",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tensorflow",
+        "description": "tensorflow",
+        "detail": "tensorflow",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "TensorBoard",
+        "importPath": "tensorflow.keras.callbacks",
+        "description": "tensorflow.keras.callbacks",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.callbacks",
+        "documentation": {}
+    },
+    {
+        "label": "ImageDataGenerator",
+        "importPath": "tensorflow.keras.preprocessing.image",
+        "description": "tensorflow.keras.preprocessing.image",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.preprocessing.image",
+        "documentation": {}
+    },
+    {
+        "label": "to_categorical",
+        "importPath": "tensorflow.keras.utils",
+        "description": "tensorflow.keras.utils",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.utils",
+        "documentation": {}
+    },
+    {
+        "label": "img_to_array",
+        "importPath": "keras.preprocessing.image",
+        "description": "keras.preprocessing.image",
+        "isExtraImport": true,
+        "detail": "keras.preprocessing.image",
+        "documentation": {}
+    },
+    {
+        "label": "click",
+        "kind": 2,
+        "importPath": "bot",
+        "description": "bot",
+        "peekOfCode": "def click(x,y):\n    win32api.SetCursorPos((x,y))\n    win32api.mouse_event(win32con.MOUSEEVENTF_LEFTDOWN,0,0)\n    time.sleep(0.01)\n    win32api.mouse_event(win32con.MOUSEEVENTF_LEFTUP,0,0)\n#1 (820,640)\n#2 (930,635)\n#3 (1027,633)\n#4 (1123,624)\ntry:",
+        "detail": "bot",
+        "documentation": {}
+    },
+    {
+        "label": "test_dir",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "test_dir = r'C:/Users/pablo/OneDrive/Escritorio/primer proye/fruit-classification10-class/versions/1/MY_data/test'\ntrain_dir = r'C:/Users/pablo/OneDrive/Escritorio/primer proye/fruit-classification10-class/versions/1/MY_data/train'\n# Listas de archivos en las carpetas\nlistaTest = os.listdir(test_dir)\nlistaTrain = os.listdir(train_dir)\n# Parámetros de la imagen\nancho, alto = 200, 200\n# Listas para entrenar y probar\netiquetas = []\nfotos = []",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "train_dir",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "train_dir = r'C:/Users/pablo/OneDrive/Escritorio/primer proye/fruit-classification10-class/versions/1/MY_data/train'\n# Listas de archivos en las carpetas\nlistaTest = os.listdir(test_dir)\nlistaTrain = os.listdir(train_dir)\n# Parámetros de la imagen\nancho, alto = 200, 200\n# Listas para entrenar y probar\netiquetas = []\nfotos = []\ndatos_train = []",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "listaTest",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "listaTest = os.listdir(test_dir)\nlistaTrain = os.listdir(train_dir)\n# Parámetros de la imagen\nancho, alto = 200, 200\n# Listas para entrenar y probar\netiquetas = []\nfotos = []\ndatos_train = []\ncon = 0\n# Procesamiento de imágenes de entrenamiento",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "listaTrain",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "listaTrain = os.listdir(train_dir)\n# Parámetros de la imagen\nancho, alto = 200, 200\n# Listas para entrenar y probar\netiquetas = []\nfotos = []\ndatos_train = []\ncon = 0\n# Procesamiento de imágenes de entrenamiento\nfor nameDir in listaTrain:",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "etiquetas",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "etiquetas = []\nfotos = []\ndatos_train = []\ncon = 0\n# Procesamiento de imágenes de entrenamiento\nfor nameDir in listaTrain:\n    print(f\"Cargando imágenes de la clase: {nameDir}\")\n    nombre = os.path.join(train_dir, nameDir)\n    for fileName in os.listdir(nombre):\n        img_path = os.path.join(nombre, fileName)",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "fotos",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "fotos = []\ndatos_train = []\ncon = 0\n# Procesamiento de imágenes de entrenamiento\nfor nameDir in listaTrain:\n    print(f\"Cargando imágenes de la clase: {nameDir}\")\n    nombre = os.path.join(train_dir, nameDir)\n    for fileName in os.listdir(nombre):\n        img_path = os.path.join(nombre, fileName)\n        img = cv2.imread(img_path)  # Cambié aquí para leer la imagen en color (RGB)",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "datos_train",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "datos_train = []\ncon = 0\n# Procesamiento de imágenes de entrenamiento\nfor nameDir in listaTrain:\n    print(f\"Cargando imágenes de la clase: {nameDir}\")\n    nombre = os.path.join(train_dir, nameDir)\n    for fileName in os.listdir(nombre):\n        img_path = os.path.join(nombre, fileName)\n        img = cv2.imread(img_path)  # Cambié aquí para leer la imagen en color (RGB)\n        # Verifica si la imagen fue cargada correctamente",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "con",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "con = 0\n# Procesamiento de imágenes de entrenamiento\nfor nameDir in listaTrain:\n    print(f\"Cargando imágenes de la clase: {nameDir}\")\n    nombre = os.path.join(train_dir, nameDir)\n    for fileName in os.listdir(nombre):\n        img_path = os.path.join(nombre, fileName)\n        img = cv2.imread(img_path)  # Cambié aquí para leer la imagen en color (RGB)\n        # Verifica si la imagen fue cargada correctamente\n        if img is not None:",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "etiquetas2",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "etiquetas2 = []\nfotos2 = []\ndatos_test = []\ncon2 = 0\n# Procesamiento de imágenes de prueba\nfor nameDir2 in listaTest:\n    nombre2 = os.path.join(test_dir, nameDir2)\n    for fileName2 in os.listdir(nombre2):\n        img_path2 = os.path.join(nombre2, fileName2)\n        img2 = cv2.imread(img_path2)  # Cambié aquí para leer la imagen en color (RGB)",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "fotos2",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "fotos2 = []\ndatos_test = []\ncon2 = 0\n# Procesamiento de imágenes de prueba\nfor nameDir2 in listaTest:\n    nombre2 = os.path.join(test_dir, nameDir2)\n    for fileName2 in os.listdir(nombre2):\n        img_path2 = os.path.join(nombre2, fileName2)\n        img2 = cv2.imread(img_path2)  # Cambié aquí para leer la imagen en color (RGB)\n        # Verifica si la imagen fue cargada correctamente",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "datos_test",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "datos_test = []\ncon2 = 0\n# Procesamiento de imágenes de prueba\nfor nameDir2 in listaTest:\n    nombre2 = os.path.join(test_dir, nameDir2)\n    for fileName2 in os.listdir(nombre2):\n        img_path2 = os.path.join(nombre2, fileName2)\n        img2 = cv2.imread(img_path2)  # Cambié aquí para leer la imagen en color (RGB)\n        # Verifica si la imagen fue cargada correctamente\n        if img2 is not None:",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "con2",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "con2 = 0\n# Procesamiento de imágenes de prueba\nfor nameDir2 in listaTest:\n    nombre2 = os.path.join(test_dir, nameDir2)\n    for fileName2 in os.listdir(nombre2):\n        img_path2 = os.path.join(nombre2, fileName2)\n        img2 = cv2.imread(img_path2)  # Cambié aquí para leer la imagen en color (RGB)\n        # Verifica si la imagen fue cargada correctamente\n        if img2 is not None:\n            img2 = cv2.resize(img2, (ancho, alto), interpolation=cv2.INTER_CUBIC)",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "fotos",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "fotos = np.array(fotos).astype(float) / 255\nprint(\"Dimensiones de fotos de entrenamiento:\", fotos.shape)\nfotos2 = np.array(fotos2).astype(float) / 255\nprint(\"Dimensiones de fotos de prueba:\", fotos2.shape)\netiquetas = to_categorical(etiquetas, num_classes=10)\netiquetas2 = to_categorical(etiquetas2, num_classes=10)\n# Configuración del generador de imágenes\nimgTrainGen = ImageDataGenerator(\n    rotation_range=50,\n    width_shift_range=0.3,",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "fotos2",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "fotos2 = np.array(fotos2).astype(float) / 255\nprint(\"Dimensiones de fotos de prueba:\", fotos2.shape)\netiquetas = to_categorical(etiquetas, num_classes=10)\netiquetas2 = to_categorical(etiquetas2, num_classes=10)\n# Configuración del generador de imágenes\nimgTrainGen = ImageDataGenerator(\n    rotation_range=50,\n    width_shift_range=0.3,\n    height_shift_range=0.3,\n    shear_range=15,",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "etiquetas",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "etiquetas = to_categorical(etiquetas, num_classes=10)\netiquetas2 = to_categorical(etiquetas2, num_classes=10)\n# Configuración del generador de imágenes\nimgTrainGen = ImageDataGenerator(\n    rotation_range=50,\n    width_shift_range=0.3,\n    height_shift_range=0.3,\n    shear_range=15,\n    zoom_range=[0.5, 1.5],\n    vertical_flip=True,",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "etiquetas2",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "etiquetas2 = to_categorical(etiquetas2, num_classes=10)\n# Configuración del generador de imágenes\nimgTrainGen = ImageDataGenerator(\n    rotation_range=50,\n    width_shift_range=0.3,\n    height_shift_range=0.3,\n    shear_range=15,\n    zoom_range=[0.5, 1.5],\n    vertical_flip=True,\n    horizontal_flip=True",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "imgTrainGen",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "imgTrainGen = ImageDataGenerator(\n    rotation_range=50,\n    width_shift_range=0.3,\n    height_shift_range=0.3,\n    shear_range=15,\n    zoom_range=[0.5, 1.5],\n    vertical_flip=True,\n    horizontal_flip=True\n)\n# Ajustar el generador al conjunto de imágenes",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "imgTrain",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "imgTrain = imgTrainGen.flow(fotos, etiquetas, batch_size=32)\n# Modelo CNN\nModeloCNN = tf.keras.models.Sequential([\n    tf.keras.layers.Conv2D(32, (3, 3), activation='relu', input_shape=(200, 200, 3)),\n    tf.keras.layers.MaxPooling2D(2, 2),\n    tf.keras.layers.Conv2D(64, (3, 3), activation='relu'),\n    tf.keras.layers.MaxPooling2D(2, 2),\n    tf.keras.layers.Conv2D(128, (3, 3), activation='relu'),\n    tf.keras.layers.MaxPooling2D(2, 2),\n    tf.keras.layers.Flatten(),",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "ModeloCNN",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "ModeloCNN = tf.keras.models.Sequential([\n    tf.keras.layers.Conv2D(32, (3, 3), activation='relu', input_shape=(200, 200, 3)),\n    tf.keras.layers.MaxPooling2D(2, 2),\n    tf.keras.layers.Conv2D(64, (3, 3), activation='relu'),\n    tf.keras.layers.MaxPooling2D(2, 2),\n    tf.keras.layers.Conv2D(128, (3, 3), activation='relu'),\n    tf.keras.layers.MaxPooling2D(2, 2),\n    tf.keras.layers.Flatten(),\n    tf.keras.layers.Dense(256, activation='relu'),\n    tf.keras.layers.Dense(10, activation='softmax')  # 10 clases de frutas",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "BoardCNN",
+        "kind": 5,
+        "importPath": "Red_neuronal",
+        "description": "Red_neuronal",
+        "peekOfCode": "BoardCNN = TensorBoard(log_dir=r\"C:\\Users\\pablo\\OneDrive\\Escritorio\\primer proye\\Modelos\\Modelo_CNN\")\n# Entrenamiento del modelo\nModeloCNN.fit(imgTrain, batch_size=32, validation_data=(fotos2, etiquetas2), epochs=100, callbacks=[BoardCNN],\n              steps_per_epoch=int(np.ceil(len(fotos) / float(32))),\n              validation_steps=int(np.ceil(len(fotos2) / float(32))))\n# Guardar el modelo y pesos\nModeloCNN.save('ClasificadorCNN.h5')\nModeloCNN.save('pesosCNN.h5')\nprint('Listo el modelo CNN')",
+        "detail": "Red_neuronal",
+        "documentation": {}
+    },
+    {
+        "label": "click",
+        "kind": 2,
+        "importPath": "resuelto",
+        "description": "resuelto",
+        "peekOfCode": "def click(x,y):\n    win32api.SetCursorPos((x,y))\n    win32api.mouse_event(win32con.MOUSEEVENTF_LEFTDOWN,0,0)\n    time.sleep(0.1) #This pauses the script for 0.1 seconds\n    win32api.mouse_event(win32con.MOUSEEVENTF_LEFTUP,0,0)\nwhile keyboard.is_pressed('q') == False:\n    if pyautogui.pixel(820, 640)[0] == 0:\n        click(820, 640)\n    if pyautogui.pixel(930, 640)[0] == 0:\n        click(930, 640)",
+        "detail": "resuelto",
+        "documentation": {}
+    },
+    {
+        "label": "ModeloCNN",
+        "kind": 5,
+        "importPath": "view",
+        "description": "view",
+        "peekOfCode": "ModeloCNN = r\"C:\\Users\\pablo\\OneDrive\\Escritorio\\primer proye\\ClasificadorCNN.h5\"\nCNN = tf.keras.models.load_model(ModeloCNN)\n# Captura de video\ncap = cv2.VideoCapture(0)\n# Nombres de las frutas\nnombres_frutas = ['manzana', 'default', 'kiwi', 'cherry', 'banana', 'mango', 'naranja', 'piña', 'frutilla', 'sandia']\nwhile True:\n    ret, frame = cap.read()\n    # Redimensiona y normaliza la imagen\n    frame_resized = cv2.resize(frame, (200, 200), interpolation=cv2.INTER_CUBIC)",
+        "detail": "view",
+        "documentation": {}
+    },
+    {
+        "label": "CNN",
+        "kind": 5,
+        "importPath": "view",
+        "description": "view",
+        "peekOfCode": "CNN = tf.keras.models.load_model(ModeloCNN)\n# Captura de video\ncap = cv2.VideoCapture(0)\n# Nombres de las frutas\nnombres_frutas = ['manzana', 'default', 'kiwi', 'cherry', 'banana', 'mango', 'naranja', 'piña', 'frutilla', 'sandia']\nwhile True:\n    ret, frame = cap.read()\n    # Redimensiona y normaliza la imagen\n    frame_resized = cv2.resize(frame, (200, 200), interpolation=cv2.INTER_CUBIC)\n    frame_normalized = np.array(frame_resized).astype(float) / 255",
+        "detail": "view",
+        "documentation": {}
+    },
+    {
+        "label": "cap",
+        "kind": 5,
+        "importPath": "view",
+        "description": "view",
+        "peekOfCode": "cap = cv2.VideoCapture(0)\n# Nombres de las frutas\nnombres_frutas = ['manzana', 'default', 'kiwi', 'cherry', 'banana', 'mango', 'naranja', 'piña', 'frutilla', 'sandia']\nwhile True:\n    ret, frame = cap.read()\n    # Redimensiona y normaliza la imagen\n    frame_resized = cv2.resize(frame, (200, 200), interpolation=cv2.INTER_CUBIC)\n    frame_normalized = np.array(frame_resized).astype(float) / 255\n    # Asegura que la imagen tiene tres canales (RGB)\n    img = img_to_array(frame_normalized)",
+        "detail": "view",
+        "documentation": {}
+    },
+    {
+        "label": "nombres_frutas",
+        "kind": 5,
+        "importPath": "view",
+        "description": "view",
+        "peekOfCode": "nombres_frutas = ['manzana', 'default', 'kiwi', 'cherry', 'banana', 'mango', 'naranja', 'piña', 'frutilla', 'sandia']\nwhile True:\n    ret, frame = cap.read()\n    # Redimensiona y normaliza la imagen\n    frame_resized = cv2.resize(frame, (200, 200), interpolation=cv2.INTER_CUBIC)\n    frame_normalized = np.array(frame_resized).astype(float) / 255\n    # Asegura que la imagen tiene tres canales (RGB)\n    img = img_to_array(frame_normalized)\n    img = np.expand_dims(img, axis=0)\n    # Realiza la predicción",
+        "detail": "view",
+        "documentation": {}
+    }
+]
